@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carlosverso | Archivo del multiverso</title>
+<style>
+:root{--bg:#080b1b;--panel:#141a35;--line:#343d70;--text:#f4f5ff;--muted:#b8c0e8;--accent:#8b7cff;--cyan:#55d9ef}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#20265a 0,transparent 34%),linear-gradient(145deg,#070916,#101633 60%,#090d20);color:var(--text);font-family:system-ui,Arial,sans-serif;line-height:1.55}
+header{text-align:center;padding:58px 18px 38px}header h1{font-size:clamp(2.4rem,8vw,4.8rem);margin:0;letter-spacing:2px;text-shadow:0 0 24px #8274ff}header p{color:var(--muted);max-width:650px;margin:12px auto}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:0 15px 25px}nav a,.filter button,.action{color:white;text-decoration:none;border:1px solid var(--line);background:#171e40;padding:9px 14px;border-radius:999px;cursor:pointer;font-weight:650}nav a:hover,.filter button.active,.action:hover{background:var(--accent);border-color:var(--accent)}
+main{max-width:1100px;margin:auto;padding:0 18px 60px}section{margin:30px 0 48px}h2{font-size:1.8rem;margin-bottom:8px}.intro{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:linear-gradient(145deg,#171e40,#11162e);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 10px 28px #0005}.card h3{margin:0 0 7px;font-size:1.2rem}.card p{color:var(--muted);margin:0 0 14px}.tag{display:inline-block;color:#d9d4ff;background:#39316c;border-radius:99px;padding:3px 9px;font-size:.78rem;margin-bottom:10px}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.filter button{font-size:.9rem}.story[hidden]{display:none}.action{border-radius:10px;padding:8px 12px}
+ul{padding-left:20px;color:var(--muted)}li{margin:5px 0}.object{border-left:3px solid var(--cyan);padding:5px 0 5px 14px;margin:12px 0}
+footer{text-align:center;color:var(--muted);padding:24px;border-top:1px solid var(--line)}
+dialog{width:min(560px,calc(100% - 28px));border:1px solid #7770d8;border-radius:20px;background:#111733;color:var(--text);padding:24px;box-shadow:0 20px 80px #000b}dialog::backdrop{background:#02040bcc}dialog h2{margin-top:0}.detail{margin:13px 0}.detail strong{color:#bcb3ff}.close{float:right;background:#353b61;border:0;color:white;padding:7px 12px;border-radius:9px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌌 CARLOSVERSO</h1>
+  <p>Un multiverso de personajes, historias, poderes, rivalidades y aventuras. Explora sus universos y descubre las fichas de sus protagonistas.</p>
+</header>
+<nav>
+  <a href="#personajes">Personajes</a><a href="#historias">Historias</a><a href="#poderes">Poderes</a><a href="#objetos">Objetos legendarios</a>
+</nav>
+<main>
+<section id="personajes">
+<h2>👥 Personajes</h2>
+<p class="intro">Abre una ficha para consultar poderes, aliados, debilidades y apariciones destacadas.</p>
+<div class="grid" id="characterGrid">
+  <article class="card"><span class="tag">Protagonista</span><h3>Carlos Origin</h3><p>El creador del Carlosverso y sus infinitos universos.</p><button class="action" onclick="showCharacter('carlos')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Antagonista</span><h3>Carlos.exe</h3><p>El rey de la corrupción, amenaza para el multiverso.</p><button class="action" onclick="showCharacter('exe')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Nivel 9</span><h3>Soul Carlos</h3><p>Una de las versiones más poderosas de Carlos.</p><button class="action" onclick="showCharacter('soul')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Mejor amigo</span><h3>Chonillo «Google»</h3><p>El mejor amigo de Carlos, conocido por su inteligencia.</p><button class="action" onclick="showCharacter('chonillo')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Amigo</span><h3>Yampis</h3><p>Relajado, distraído y muy futbolero.</p><button class="action" onclick="showCharacter('yampis')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Presidenta</span><h3>Doménica</h3><p>La presidenta del curso; su mandato tiene fama propia.</p><button class="action" onclick="showCharacter('domenica')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Vicepresidenta</span><h3>Luzdari</h3><p>La pareja de Carlos; le encanta recibir toda su atención.</p><button class="action" onclick="showCharacter('luzdari')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Favorita</span><h3>Colette</h3><p>La favorita de Carlos en el arco de Brawl Stars.</p><button class="action" onclick="showCharacter('colette')">Ver ficha</button></article>
+  <article class="card"><span class="tag"> favorita</span><h3>Miku Nakano</h3><p>Una de las favoritas del Carlosverso.</p><button class="action" onclick="showCharacter('miku')">Ver ficha</button></article>
+  <article class="card"><span class="tag">Poder #2</span><h3>Kirby</h3><p>Una fuerza formidable dentro del multiverso.</p><button class="action" onclick="showCharacter('kirby')">Ver ficha</button></article>
+</div>
+</section>
+<section id="historias">
+<h2>📚 Historias del Carlosverso</h2>
+<p class="intro">Usa los filtros para encontrar cada aventura.</p>
+<div class="filter" id="filters">
+<button class="active" data-filter="all">Todas</button><button data-filter="fnf">FNF</button><button data-filter="multiverso">Multiverso</button><button data-filter="comedia">Comedia</button><button data-filter="escolar">Vida escolar</button><button data-filter="duolingo">Duolingo</button>
+</div>
+<div class="grid" id="storyGrid">
+<article class="card story" data-category="fnf"><span class="tag">FNF</span><h3>Corruption Reimagined +plus</h3><p>La corrupción se extiende y Carlos.exe amenaza con conquistar el Carlosverso.</p></article>
+<article class="card story" data-category="multiverso"><span class="tag">Multiverso</span><h3>La batalla de las Gemas</h3><p>Thanos descubre las gemas y lleva sus planes a un nivel inesperado.</p></article>
+<article class="card story" data-category="comedia"><span class="tag">Comedia</span><h3>Carlos compra todo</h3><p>La mente de tiburón de Carlos lo lleva a comprar absolutamente todo.</p></article>
+<article class="card story" data-category="comedia"><span class="tag">Comedia</span><h3>La buena vecindad</h3><p>El Chavo, Quico y Don Ramón protagonizan nuevas aventuras.</p></article>
+<article class="card story" data-category="escolar"><span class="tag">Vida escolar</span><h3>Historias de Parrales</h3><p>Las aventuras de Carlos, sus compañeros y sus profesores.</p></article>
+<article class="card story" data-category="duolingo"><span class="tag">Duolingo</span><h3>Thanos contra Duolingo</h3><p>Las gemas se cruzan con las lecciones y la racha de Duo.</p></article>
+</div>
+</section>
+<section id="poderes">
+<h2>⚡ Poderes y niveles</h2>
+<div class="grid">
+<div class="card"><h3>Top de poder</h3><p>🥇 Mamá de Carlos<br>🥈 Kirby<br>Otras versiones de Carlos ocupan posiciones destacadas según su forma y nivel.</p></div>
+<div class="card"><h3>Versiones especiales</h3><p><b>Soul Carlos:</b> nivel 9<br><b>Narrador Carlos:</b> nivel 7<br><b>Carlos.exe:</b> amenaza multiversal.</p></div>
+</div>
+</section>
+<section id="objetos">
+<h2>🏆 Objetos legendarios</h2>
+<div class="object"><b>Encebollado legendario:</b> el objeto culinario supremo del Carlosverso.</div>
+<div class="object"><b>Espada del infinito:</b> requiere las firmas de los tres mejores amigos y tiene un poder extraordinario.</div>
+<div class="object"><b>Aura divina:</b> reliquia vinculada a firmas divinas; concede vuelo e inmunidad a la corrupción dentro del canon.</div>
+<div class="object"><b>Gema de la velocidad:</b> permite acelerar las lecciones con distintas velocidades.</div>
+</section>
+</main>
+<footer>🌌 Carlosverso — Las historias continúan...</footer>
+<dialog id="characterDialog">
+<button class="close" onclick="document.getElementById('characterDialog').close()">Cerrar ✕</button>
+<div id="characterDetails"></div>
+</dialog>
+<script>
+const characters={
+carlos:{name:"Carlos Origin",power:"Creador del Carlosverso; posee la Gema del Tiempo.",allies:"Chonillo «Google», Yampis, Doménica, Luzdari y sus amigos.",weakness:"Nunca ser olvidado. La idea de que sus seres queridos lo olviden es su mayor punto débil.",appearances:"Creación del Carlosverso, historias de Parrales y aventuras de las gemas."},
+exe:{name:"Carlos.exe",power:"Rey de la corrupción; amenaza a escala multiversal.",allies:"Por definir en el canon.",weakness:"Por definir en el canon.",appearances:"FNF Corruption Reimagined +plus y la batalla final."},
+soul:{name:"Soul Carlos",power:"Nivel 9.",allies:"Por definir en el canon.",weakness:"Por definir en el canon.",appearances:"Final de Soul Carlos."},
+chonillo:{name:"Chonillo «Google»",power:"Gran inteligencia y capacidad para encontrar respuestas.",allies:"Carlos y sus amigos.",weakness:"Por definir en el canon.",appearances:"Aventuras del Carlosverso y misiones junto a Carlos."},
+yampis:{name:"Yampis",power:"Por definir en el canon.",allies:"Carlos y sus amigos.",weakness:"Por definir en el canon.",appearances:"Historias de Parrales y aventuras del grupo."},
+domenica:{name:"Doménica",power:"Autoridad como presidenta del curso.",allies:"Sus compañeros y aliados por definir.",weakness:"¡Su propia dictadura! Si los demás no siguen sus órdenes, su autoridad se tambalea.",appearances:"Historias de Parrales y aventuras escolares."},
+luzdari:{name:"Luzdari",power:"Por definir en el canon.",allies:"Carlos y sus compañeros.",weakness:"Le gusta que le presten atención solo a ella. Si Carlos se distrae o no le hace caso, se debilita.",appearances:"Historias de Parrales y momentos con Carlos."},
+colette:{name:"Colette",power:"Por definir en el canon.",allies:"Carlos.",weakness:"Por definir en el canon.",appearances:"Arco de Brawl Stars y la historia de Carlos comprándolo todo."},
+miku:{name:"Miku Nakano",power:"Por definir en el canon.",allies:"Por definir en el canon.",weakness:"Por definir en el canon.",appearances:"Carlosverso."},
+kirby:{name:"Kirby",power:"Puesto #2 en el top de poder.",allies:"Por definir en el canon.",weakness:"Por definir en el canon.",appearances:"Escalafón de poder del Carlosverso."}
+};
+function showCharacter(id){const c=characters[id];document.getElementById("characterDetails").innerHTML=`<h2>${c.name}</h2><div class="detail"><strong>⚡ Poder:</strong><br>${c.power}</div><div class="detail"><strong>🤝 Aliados:</strong><br>${c.allies}</div><div class="detail"><strong>🎯 Debilidad:</strong><br>${c.weakness}</div><div class="detail"><strong>📖 Apariciones destacadas:</strong><br>${c.appearances}</div>`;document.getElementById("characterDialog").showModal()}
+document.querySelectorAll("#filters button").forEach(button=>button.addEventListener("click",()=>{document.querySelectorAll("#filters button").forEach(b=>b.classList.remove("active"));button.classList.add("active");const f=button.dataset.filter;document.querySelectorAll(".story").forEach(card=>card.hidden=f!=="all"&&card.dataset.category!==f)}));
+</script>
+</body>
+</html>
