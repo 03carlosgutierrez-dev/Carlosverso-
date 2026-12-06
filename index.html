@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Carlosverso — Archivo Multiversal</title>
+<style>
+:root{--bg:#101323;--panel:#1a2038;--ink:#f3f5ff;--muted:#b8c1df;--gold:#ffd166;--blue:#78a9ff;--pink:#ff8fc7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#29345d,#101323 55%);color:var(--ink);font:16px/1.6 system-ui,Arial}
+header{text-align:center;padding:55px 18px;background:linear-gradient(135deg,#202d58cc,#512d63aa)}h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.05;color:var(--gold);margin:0}
+header p{max-width:720px;margin:18px auto}nav{position:sticky;top:0;background:#11182aee;padding:12px;text-align:center;z-index:2}nav a{color:var(--blue);margin:0 9px;text-decoration:none;font-weight:bold}
+main{max-width:1050px;margin:auto;padding:25px 18px 65px}section{margin:25px 0;background:var(--panel);padding:22px;border:1px solid #354064;border-radius:18px;scroll-margin-top:65px}
+h2{color:var(--gold);margin-top:0}h3{color:var(--pink);margin-bottom:5px}.intro,.card p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#11182b;padding:16px;border-radius:14px;border:1px solid #354064}.tag{display:inline-block;background:#303c65;color:#e8edff;padding:3px 9px;border-radius:99px;font-size:.82rem;margin:3px}
+button{cursor:pointer;font:inherit}.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.filter-btn,.detail-btn{border:1px solid #53648f;background:#11182b;color:white;padding:9px 14px;border-radius:999px}.filter-btn.active,.filter-btn:hover,.detail-btn:hover{background:#40558c;border-color:var(--gold)}.story-card[hidden]{display:none}
+footer{text-align:center;color:var(--muted);padding:25px}dialog{width:min(92vw,560px);max-height:85vh;overflow:auto;border:1px solid #6476aa;border-radius:18px;background:#151d35;color:var(--ink);padding:22px}dialog::backdrop{background:#050817bb}.dialog-top{display:flex;justify-content:space-between;align-items:center}.close-btn{background:#303c65;color:white;border:0;border-radius:8px;padding:8px 12px}
+@media(max-width:560px){section{padding:17px}nav a{display:inline-block;margin:4px}}
+</style></head><body>
+<header><h1>EL CARLOSVERSO</h1><p>Un multiverso de historias, personajes, batallas, videojuegos, amistades… y, por supuesto, encebollado legendario. 🗿</p><span class="tag">Archivo multiversal</span><span class="tag">Historias</span><span class="tag">Canon de Carlos</span></header>
+<nav><a href="#inicio">Inicio</a><a href="#personajes">Personajes</a><a href="#historias">Historias</a><a href="#poderes">Poderes</a><a href="#objetos">Objetos</a></nav>
+<main>
+<section id="inicio"><h2>🌌 Bienvenido al archivo</h2><p class="intro">El Carlosverso reúne incontables mundos y versiones de Carlos. Algunas aventuras son cómicas, otras épicas y otras mezclan universos de videojuegos, animación y vida escolar.</p><p><b>Regla principal:</b> cada historia puede tener su propio universo, pero todas forman parte del gran Carlosverso.</p></section>
+<section id="personajes"><h2>⭐ Personajes principales</h2><p class="intro">Pulsa «Ver ficha» para consultar los datos conocidos de cada personaje.</p><div class="grid" id="characters">
+<div class="card"><h3>Carlos Origin</h3><p>Creador del Carlosverso y figura central del canon de las gemas.</p><button class="detail-btn" data-c="origin">Ver ficha</button></div>
+<div class="card"><h3>Carlos.exe</h3><p>Versión vinculada a la corrupción.</p><button class="detail-btn" data-c="exe">Ver ficha</button></div>
+<div class="card"><h3>Soul Carlos</h3><p>Versión de gran poder.</p><button class="detail-btn" data-c="soul">Ver ficha</button></div>
+<div class="card"><h3>Chonillo «Google»</h3><p>Mejor amigo de Carlos, inteligente y compañero habitual.</p><button class="detail-btn" data-c="chonillo">Ver ficha</button></div>
+<div class="card"><h3>Yampis</h3><p>Amigo del grupo, aficionado al fútbol.</p><button class="detail-btn" data-c="yampis">Ver ficha</button></div>
+<div class="card"><h3>Doménica</h3><p>Personaje importante de las historias escolares.</p><button class="detail-btn" data-c="domenica">Ver ficha</button></div>
+<div class="card"><h3>Luzdari</h3><p>Personaje escolar y pareja de Carlos en el canon actual.</p><button class="detail-btn" data-c="luzdari">Ver ficha</button></div>
+<div class="card"><h3>Colette</h3><p>Favorita de Carlos en el arco de Brawl Stars.</p><button class="detail-btn" data-c="colette">Ver ficha</button></div>
+<div class="card"><h3>Miku Nakano</h3><p>Una de las favoritas de Carlos.</p><button class="detail-btn" data-c="miku">Ver ficha</button></div>
+<div class="card"><h3>Kirby</h3><p>Una fuerza descomunal del multiverso.</p><button class="detail-btn" data-c="kirby">Ver ficha</button></div></div></section>
+<section id="historias"><h2>📚 Grandes sagas e historias</h2><p class="intro">Usa los filtros para encontrar una aventura por categoría.</p>
+<div class="filter-bar"><button class="filter-btn active" data-filter="todas" aria-pressed="true">Todas</button><button class="filter-btn" data-filter="fnf" aria-pressed="false">FNF</button><button class="filter-btn" data-filter="multiverso" aria-pressed="false">Multiverso</button><button class="filter-btn" data-filter="comedia" aria-pressed="false">Comedia</button><button class="filter-btn" data-filter="escolar" aria-pressed="false">Vida escolar</button><button class="filter-btn" data-filter="duolingo" aria-pressed="false">Duolingo</button></div><p id="filter-status" class="intro" aria-live="polite">Mostrando todas las historias.</p><div class="grid" id="stories">
+<div class="card story-card" data-cat="fnf"><h3>FNF Corruption Reimagined +plus</h3><p>Saga de corrupción con semanas, niveles y versiones alternativas. Carlos.exe busca extender su dominio.</p><span class="tag">FNF</span><span class="tag">Corrupción</span></div>
+<div class="card story-card" data-cat="multiverso"><h3>La batalla de las Gemas</h3><p>Thanos entra al Carlosverso y lucha por las Gemas del Infinito. La Gema del Tiempo de Carlos Origin es decisiva.</p><span class="tag">Multiverso</span><span class="tag">Marvel</span></div>
+<div class="card story-card" data-cat="comedia"><h3>La compra de todo</h3><p>Carlos usa su mente de tiburón para comprar empresas, aplicaciones, videojuegos y encebollados.</p><span class="tag">Comedia</span></div>
+<div class="card story-card" data-cat="comedia"><h3>La buena vecindad</h3><p>Aventura con el Chavo, Quico, Don Ramón y compañía, con fiestas y batallas de rap.</p><span class="tag">Comedia</span><span class="tag">Crossover</span></div>
+<div class="card story-card" data-cat="escolar"><h3>Historias de Parrales</h3><p>Aventuras escolares con compañeros, profesores, fútbol y amistad.</p><span class="tag">Vida escolar</span></div>
+<div class="card story-card" data-cat="duolingo"><h3>Thanos y Duolingo</h3><p>Thanos descubre Duolingo y convierte sus lecciones en una misión cósmica.</p><span class="tag">Duolingo</span><span class="tag">Humor</span></div></div></section>
+<section id="poderes"><h2>⚡ Poderes y escalas</h2><p>El poder cambia según la historia y la versión del personaje. Entre las figuras destacadas están la mamá de Carlos (puesto número 1 del top), Kirby (puesto número 2) y Carlos en sus distintas formas.</p><div class="grid"><div class="card"><h3>Carlos Origin</h3><p>Creación de universos y control de la Gema del Tiempo, según el arco correspondiente.</p></div><div class="card"><h3>Carlos.exe</h3><p>Poder de corrupción y amenaza multiversal.</p></div><div class="card"><h3>Aura divina</h3><p>Objeto legendario que concede vuelo e inmunidad a la corrupción dentro del lore.</p></div></div></section>
+<section id="objetos"><h2>🏆 Objetos legendarios</h2><div class="grid"><div class="card"><h3>Encebollado legendario</h3><p>El objeto gastronómico supremo.</p></div><div class="card"><h3>Espada del infinito</h3><p>Arma legendaria asociada a firmas de los tres mejores amigos, un golpe crítico extraordinario y un periodo de inmunidad.</p></div><div class="card"><h3>Aura divina</h3><p>Reliquia mítica que otorga vuelo e inmunidad a la corrupción.</p></div><div class="card"><h3>Gema de la velocidad</h3><p>Permite acelerar las lecciones de Duolingo en el arco de Thanos.</p></div></div></section>
+<section><h2>🧭 Canon vivo</h2><p>Esta enciclopedia puede ampliarse con nuevas historias, cronologías, fichas, rankings y finales alternativos.</p></section>
+</main>
+<dialog id="profile"><div class="dialog-top"><h2 id="profile-name">Ficha</h2><button class="close-btn" id="close" aria-label="Cerrar">✕</button></div><div id="profile-body"></div></dialog>
+<footer>Hecho para el Carlosverso · Edición interactiva</footer>
+<script>
+const data={
+origin:["Carlos Origin","Creador del Carlosverso","Creación de universos; posee la Gema del Tiempo en el arco de las gemas.","Por definir en la ficha completa.","Por definir en el canon.","La batalla de las Gemas; historias del origen."],
+exe:["Carlos.exe","Rey de la corrupción","Corrupción y amenaza multiversal; sus niveles varían según la saga.","Por definir en la ficha completa.","Por definir en el canon.","FNF Corruption Reimagined +plus; batalla final All Stars."],
+soul:["Soul Carlos","Versión de gran poder","Nivel 9 según la escala del lore compartida.","Por definir en la ficha completa.","Por definir en el canon.","Final de Soul Carlos."],
+chonillo:["Chonillo «Google»","Mejor amigo de Carlos","Inteligencia destacada; nivel de combate por definir.","Carlos y el grupo de amigos.","Por definir en el canon.","Aventuras habituales del Carlosverso."],
+yampis:["Yampis","Amigo del grupo","Afición y habilidades futbolísticas; nivel de combate por definir.","Carlos y el grupo de amigos.","Por definir en el canon.","Historias de Parrales y aventuras del grupo."],
+domenica:["Doménica","Personaje de las historias escolares","Por definir en el canon.","Por definir en la ficha completa.","Por definir en el canon.","Historias de Parrales y líneas escolares."],
+luzdari:["Luzdari","Pareja de Carlos en el canon actual","Por definir en el canon.","Carlos y sus amistades.","Por definir en el canon.","Historias de Parrales y aventuras escolares."],
+colette:["Colette","Favorita de Carlos en el arco de Brawl Stars","Habilidades de su universo; escala del Carlosverso por definir.","Carlos, dentro de ese arco.","Por definir en el canon.","La compra de todo; historias de Brawl Stars."],
+miku:["Miku Nakano","Personaje favorito de Carlos","No se ha establecido un nivel de combate en el canon.","Por definir en la ficha completa.","Por definir en el canon.","Cruces entre universos."],
+kirby:["Kirby","Fuerza descomunal del multiverso","Puesto número 2 en el top de poder compartido.","Por definir en la ficha completa.","Por definir en el canon.","Rankings y cruces del Carlosverso."]
+};
+const dlg=document.getElementById('profile'),body=document.getElementById('profile-body');
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{const d=data[b.dataset.c];document.getElementById('profile-name').textContent=d[0];body.innerHTML='<p><span class="tag">'+d[1]+'</span></p><h3>⚡ Nivel de poder</h3><p>'+d[2]+'</p><h3>🤝 Aliados</h3><p>'+d[3]+'</p><h3>⚠️ Debilidades</h3><p>'+d[4]+'</p><h3>📚 Apariciones destacadas</h3><p>'+d[5]+'</p>';dlg.showModal();}));
+document.getElementById('close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const buttons=document.querySelectorAll('.filter-btn'),cards=document.querySelectorAll('.story-card'),status=document.getElementById('filter-status');
+buttons.forEach(b=>b.addEventListener('click',()=>{let n=0;cards.forEach(c=>{const show=b.dataset.filter==='todas'||c.dataset.cat===b.dataset.filter;c.hidden=!show;if(show)n++});buttons.forEach(x=>{const active=x===b;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});status.textContent=b.dataset.filter==='todas'?'Mostrando todas las historias ('+n+').':'Historias encontradas: '+n+'.'}));
+</script></body></html>
